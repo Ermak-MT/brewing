@@ -34,6 +34,7 @@ brewing.settings.fury_sun_sword_wait_time= tonumber(settings:get("fury_sun_sword
 if minetest.get_modpath("mana") ~= nil then
 	--Add
 	brewing.settings.mana_magic_donut = tonumber(settings:get("mana_magic_donut"))
+	brewing.settings.mana_magic_apple = tonumber(settings:get("mana_magic_apple"))
 	brewing.settings.mana_fay_cake = tonumber(settings:get("mana_fay_cake"))
 	brewing.settings.mana_nymph_salad = tonumber(settings:get("mana_nymph_salad"))
 	brewing.settings.mana_siren_soup = tonumber(settings:get("mana_siren_soup"))

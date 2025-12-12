@@ -137,7 +137,13 @@ minetest.register_node("brewing:magic_apple", {
 		fixed = {-3 / 16, -7 / 16, -3 / 16, 3 / 16, 4 / 16, 3 / 16}
 	},
 	groups = {fleshy = 3, dig_immediate = 3},
-	on_use = minetest.item_eat(4),
+	on_use = function (itemstack, user, pointed_thing)
+		if minetest.get_modpath("mana") ~= nil then
+			mana.add_up_to(user:get_player_name(), brewing.settings.mana_magic_apple)
+		end
+		return minetest.do_item_eat(2, nil, itemstack, user, pointed_thing)
+	end,
+	
 	sounds = default.node_sound_leaves_defaults(),
 
 	after_place_node = function(pos, placer, itemstack)
