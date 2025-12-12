@@ -20,9 +20,9 @@ minetest.register_tool("brewing:magic_pickaxe", {
 minetest.register_craft({
 	output = '"brewing:magic_pickaxe" 1',
 	recipe = {
-		{'brewing:magic_crystal', 'brewing:magic_crystal', 'brewing:magic_crystal'},
-		{'', 'default:stick', ''},
-		{'', 'default:stick', ''}
+		{'brewing:magic_rose_petals', 'brewing:magic_rose_petals', 'brewing:magic_rose_petals'},
+		{'',                               'default:stick',                                 ''},
+		{'',                               'default:stick',                                 ''}
 	}
 })
 
@@ -44,9 +44,9 @@ minetest.register_tool("brewing:magic_axe", {
 minetest.register_craft({
 	output = '"brewing:magic_axe" 1',
 	recipe = {
-		{'brewing:magic_crystal', 'brewing:magic_crystal', ''},
-		{'brewing:magic_crystal', 'default:stick', ''},
-		{'', 'default:stick', ''}
+		{'brewing:magic_rose_petals', 'brewing:magic_rose_petals', ''},
+		{'brewing:magic_rose_petals', 'default:stick',             ''},
+		{'',                          'default:stick',             ''}
 	}
 })
 
@@ -68,9 +68,9 @@ minetest.register_tool("brewing:magic_shovel", {
 minetest.register_craft({
 	output = '"brewing:magic_shovel" 1',
 	recipe = {
-		{'', 'brewing:magic_crystal', ''},
-		{'', 'default:stick', ''},
-		{'', 'default:stick', ''}
+		{'', 'brewing:magic_rose_petals', ''},
+		{'',      'default:stick',        ''},
+		{'',      'default:stick',        ''}
 	}
 })
 
@@ -79,16 +79,7 @@ farming.register_hoe("brewing:magic_hoe", {
 	description = S("Magic Hoe"),
 	inventory_image = "magic_hoe.png",
 	max_uses = 500,
-	material = "brewing:magic_crystal_piece"
-})
-
-minetest.register_craft({
-	output = '"brewing:magic_hoe" 1',
-	recipe = {
-		{'brewing:magic_crystal', 'brewing:magic_crystal', ''},
-		{'', 'default:stick', ''},
-		{'', 'default:stick', ''}
-	}
+	material = "brewing:magic_crystal"
 })
 
 -- Magic Sword
@@ -109,8 +100,8 @@ minetest.register_tool("brewing:magic_sword", {
 minetest.register_craft({
 	output = '"brewing:magic_sword" 1',
 	recipe = {
-		{'', 'brewing:magic_crystal', ''},
-		{'', 'brewing:magic_crystal', ''},
-		{'', 'default:stick', ''}
+		{'', 'brewing:magic_rose_petals', ''},
+		{'', 'brewing:magic_rose_petals', ''},
+		{'',   'brewing:magic_crystal',   ''}
 	}
 })
